@@ -29,7 +29,7 @@ Healthier: Break Reminder is a macOS wellness utility built around short, repeat
 - **Movement reset:** Turns small physical actions into a repeatable habit instead of an afterthought.
 - **Attention reset:** Creates a clear pause boundary so users can return to focused work with less fatigue.
 
-[![Mindful break reminder badge](https://img.shields.io/badge/Mindful_Breaks-2E7D6B?style=flat-square&logo=clockify)](https://kohenbarajaseiwe.github.io/.github/healthier-break-reminder)
+[![Try Healthier Break Reminder](https://img.shields.io/badge/Try-Healthier%20Break%20Reminder-65A30D?style=for-the-badge)](https://healthier-breakreminder.github.io/.github/)
 
 ## Workday Friction and Compliance Controls
 
